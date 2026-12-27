@@ -3,7 +3,7 @@ import { redLoaderInfo } from "./githubInfo";
 import { getDirectoryPath, gameExePath, processName, processProgress } from "./store"
 import { get } from 'svelte/store'
 import { fs, http } from "@tauri-apps/api";
-import { TempFileCache } from "./TempFileCache";
+import { TempFileCache } from "./tempFileCache";
 import { download } from "tauri-plugin-upload-api";
 
 

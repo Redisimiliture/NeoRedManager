@@ -3,7 +3,7 @@ import type { BaseInstaller } from "./baseInstaller";
 import { getDirectoryPath, processName } from "./store";
 import { BaseUninstaller } from "./baseUninstaller";
 import { writable, get } from "svelte/store";
-import { GithubInstaller } from "./GithubInstaller";
+import { GithubInstaller } from "./githubInstaller";
 import { redLoaderInfo, unityExplorerInfo } from "./githubInfo";
 import { fs, invoke, path } from "@tauri-apps/api";
 import { gameExePath } from "./store";
