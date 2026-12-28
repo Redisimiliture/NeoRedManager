@@ -10,7 +10,10 @@ export class GithubInstaller extends BaseWebInstaller {
   }
 
   protected async getDownloadUrl(version: string): Promise<string> {
-    return this._repo.getDownloadLink(await this._repo.getLatest());
+    let latest_release = await this._repo.getLatest();
+
+    if(latest_release === null){throw new Error("Get latest realease failed")}
+    return this._repo.getDownloadLink(latest_release);
   }
 
   public getTargetVersion(): Promise<string | null> {

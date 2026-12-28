@@ -21,6 +21,10 @@ export abstract class BaseWebInstaller extends BaseZipInstaller {
     const exeDir = await getDirectoryPath();
 
     const selectedVersion = await redLoaderInfo.getLatest();
+    if (selectedVersion === null)
+    {
+      throw new Error("Couldn't determine the latest Redloader version")
+    }
     await this.newInstall(exeDir, selectedVersion);
   }
 
